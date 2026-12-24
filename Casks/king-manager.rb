@@ -1,6 +1,6 @@
 cask "king-manager" do
-  version "1.1.1"
-  sha256 "61381c2555009ea2d04781895fdd97164b77702dca309b3423fd091e2386080d"
+  version "1.2.0"
+  sha256 "fc4e8c8921cc9bb36c21b7698ecb6bfda3606d62062db42003ec819a6d06e398"
 
   url "https://github.com/tonnaio87/homebrew-king-manager/releases/download/v#{version}/king-manager-macos.dmg"
   name "King Manager"
